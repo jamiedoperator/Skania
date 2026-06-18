@@ -155,5 +155,5 @@ Issues and PRs welcome. Test against your platform and report any command syntax
 
 ## Author
 
-**Will** — Network & Security Engineer  
+**Jim** — Network & Security Engineer  
 Built to solve a repetitive problem in production network operations.
